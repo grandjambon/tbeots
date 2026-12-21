@@ -1,0 +1,59 @@
+{
+  "resultSet": {"count": 6},
+  "matches": [
+    {
+      "id": 101,
+      "utcDate": "2027-03-27T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 30,
+      "homeTeam": {"id": 1, "name": "North City"},
+      "awayTeam": {"id": 7, "name": "Harbour Albion"},
+      "score": {"fullTime": {"home": 3, "away": 1}}
+    },
+    {
+      "id": 102,
+      "utcDate": "2027-03-28T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeam": {"id": 2, "name": "South United"},
+      "awayTeam": {"id": 3, "name": "East Athletic"},
+      "score": {"fullTime": {"home": null, "away": null}}
+    },
+    {
+      "id": 103,
+      "utcDate": "2027-04-03T16:30:00Z",
+      "status": "SCHEDULED",
+      "matchday": 32,
+      "homeTeam": {"id": 8, "name": "Vale Wanderers"},
+      "awayTeam": {"id": 4, "name": "West Rovers"},
+      "score": {"fullTime": {"home": null, "away": null}}
+    },
+    {
+      "id": 104,
+      "utcDate": "2027-04-04T14:00:00Z",
+      "status": "POSTPONED",
+      "matchday": 32,
+      "homeTeam": {"id": 5, "name": "Central FC"},
+      "awayTeam": {"id": 6, "name": "County Town"},
+      "score": {"fullTime": {"home": null, "away": null}}
+    },
+    {
+      "id": 105,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "status": "AWARDED",
+      "matchday": 33,
+      "homeTeam": {"id": 6, "name": "County Town"},
+      "awayTeam": {"id": 1, "name": "North City"},
+      "score": {"fullTime": {"home": 0, "away": 3}}
+    },
+    {
+      "id": 106,
+      "utcDate": "2027-04-11T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeam": {"id": 7, "name": "Harbour Albion"},
+      "awayTeam": {"id": 8, "name": "Vale Wanderers"},
+      "score": {"fullTime": {"home": null, "away": null}}
+    }
+  ]
+}

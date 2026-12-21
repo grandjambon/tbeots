@@ -43,8 +43,8 @@
                     <path>/${project.artifactId}</path>
                     <update>true</update>
                     <url>http://localhost:8080/manager/text</url>
-                    <username>tomcat</username>
-                    <password>catboj08</password>
+                    <username>${env.TOMCAT_USERNAME}</username>
+                    <password>${env.TOMCAT_PASSWORD}</password>
                 </configuration>
             </plugin>
         </plugins>

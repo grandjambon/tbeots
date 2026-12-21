@@ -1,0 +1,2708 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T15:59:07Z",
+  "source": {
+    "name": "football-data.org",
+    "url": "https://www.football-data.org/"
+  },
+  "competition": {
+    "code": "PL",
+    "name": "Premier League",
+    "emblem": "https://crests.football-data.org/PL.png"
+  },
+  "season": {
+    "id": 2502,
+    "startDate": "2026-08-21",
+    "endDate": "2027-05-30",
+    "currentMatchday": 16
+  },
+  "clubs": [
+    {
+      "id": 57,
+      "name": "Arsenal FC",
+      "shortName": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "position": 1
+    },
+    {
+      "id": 65,
+      "name": "Manchester City FC",
+      "shortName": "Man City",
+      "tla": "MCI",
+      "crest": "https://crests.football-data.org/65.png",
+      "position": 2
+    },
+    {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "shortName": "Brighton Hove",
+      "tla": "BHA",
+      "crest": "https://crests.football-data.org/397.png",
+      "position": 3
+    },
+    {
+      "id": 64,
+      "name": "Liverpool FC",
+      "shortName": "Liverpool",
+      "tla": "LIV",
+      "crest": "https://crests.football-data.org/64.png",
+      "position": 4
+    },
+    {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United",
+      "tla": "LEE",
+      "crest": "https://crests.football-data.org/341.png",
+      "position": 5
+    },
+    {
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford",
+      "tla": "BRE",
+      "crest": "https://crests.football-data.org/402.png",
+      "position": 6
+    },
+    {
+      "id": 67,
+      "name": "Newcastle United FC",
+      "shortName": "Newcastle",
+      "tla": "NEW",
+      "crest": "https://crests.football-data.org/67.png",
+      "position": 7
+    },
+    {
+      "id": 322,
+      "name": "Hull City AFC",
+      "shortName": "Hull City",
+      "tla": "HUL",
+      "crest": "https://crests.football-data.org/322.png",
+      "position": 8
+    },
+    {
+      "id": 61,
+      "name": "Chelsea FC",
+      "shortName": "Chelsea",
+      "tla": "CHE",
+      "crest": "https://crests.football-data.org/61.png",
+      "position": 9
+    },
+    {
+      "id": 1044,
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "tla": "BOU",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "position": 10
+    },
+    {
+      "id": 58,
+      "name": "Aston Villa FC",
+      "shortName": "Aston Villa",
+      "tla": "AVL",
+      "crest": "https://crests.football-data.org/58.png",
+      "position": 11
+    },
+    {
+      "id": 73,
+      "name": "Tottenham Hotspur FC",
+      "shortName": "Tottenham",
+      "tla": "TOT",
+      "crest": "https://crests.football-data.org/73.png",
+      "position": 12
+    },
+    {
+      "id": 351,
+      "name": "Nottingham Forest FC",
+      "shortName": "Nottingham",
+      "tla": "NOT",
+      "crest": "https://crests.football-data.org/351.png",
+      "position": 13
+    },
+    {
+      "id": 62,
+      "name": "Everton FC",
+      "shortName": "Everton",
+      "tla": "EVE",
+      "crest": "https://crests.football-data.org/62.png",
+      "position": 14
+    },
+    {
+      "id": 1076,
+      "name": "Coventry City FC",
+      "shortName": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "position": 15
+    },
+    {
+      "id": 71,
+      "name": "Sunderland AFC",
+      "shortName": "Sunderland",
+      "tla": "SUN",
+      "crest": "https://crests.football-data.org/71.png",
+      "position": 16
+    },
+    {
+      "id": 63,
+      "name": "Fulham FC",
+      "shortName": "Fulham",
+      "tla": "FUL",
+      "crest": "https://crests.football-data.org/63.png",
+      "position": 17
+    },
+    {
+      "id": 354,
+      "name": "Crystal Palace FC",
+      "shortName": "Crystal Palace",
+      "tla": "CRY",
+      "crest": "https://crests.football-data.org/354.png",
+      "position": 18
+    },
+    {
+      "id": 349,
+      "name": "Ipswich Town FC",
+      "shortName": "Ipswich Town",
+      "tla": "IPS",
+      "crest": "https://crests.football-data.org/349.png",
+      "position": 19
+    },
+    {
+      "id": 66,
+      "name": "Manchester United FC",
+      "shortName": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "position": 20
+    }
+  ],
+  "teams": [
+    {
+      "id": 57,
+      "name": "Arsenal FC",
+      "shortName": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "position": 1,
+      "played": 16,
+      "won": 11,
+      "drawn": 4,
+      "lost": 1,
+      "points": 37,
+      "goalDifference": 14,
+      "form": [],
+      "maximumPoints": 103,
+      "titleStatus": "alive"
+    },
+    {
+      "id": 65,
+      "name": "Manchester City FC",
+      "shortName": "Man City",
+      "tla": "MCI",
+      "crest": "https://crests.football-data.org/65.png",
+      "position": 2,
+      "played": 16,
+      "won": 9,
+      "drawn": 4,
+      "lost": 3,
+      "points": 31,
+      "goalDifference": 11,
+      "form": [],
+      "maximumPoints": 97,
+      "titleStatus": "alive"
+    },
+    {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "shortName": "Brighton Hove",
+      "tla": "BHA",
+      "crest": "https://crests.football-data.org/397.png",
+      "position": 3,
+      "played": 16,
+      "won": 9,
+      "drawn": 3,
+      "lost": 4,
+      "points": 30,
+      "goalDifference": 21,
+      "form": [],
+      "maximumPoints": 96,
+      "titleStatus": "alive"
+    },
+    {
+      "id": 64,
+      "name": "Liverpool FC",
+      "shortName": "Liverpool",
+      "tla": "LIV",
+      "crest": "https://crests.football-data.org/64.png",
+      "position": 4,
+      "played": 16,
+      "won": 8,
+      "drawn": 5,
+      "lost": 3,
+      "points": 29,
+      "goalDifference": 7,
+      "form": [],
+      "maximumPoints": 95,
+      "titleStatus": "alive"
+    },
+    {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United",
+      "tla": "LEE",
+      "crest": "https://crests.football-data.org/341.png",
+      "position": 5,
+      "played": 16,
+      "won": 7,
+      "drawn": 6,
+      "lost": 3,
+      "points": 27,
+      "goalDifference": 10,
+      "form": [],
+      "maximumPoints": 93,
+      "titleStatus": "alive"
+    },
+    {
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford",
+      "tla": "BRE",
+      "crest": "https://crests.football-data.org/402.png",
+      "position": 6,
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "points": 25,
+      "goalDifference": 12,
+      "form": [],
+      "maximumPoints": 91,
+      "titleStatus": "alive"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 560542,
+      "utcDate": "2026-08-21T19:00:00Z",
+      "localDate": "2026-08-21",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 57,
+      "awayTeamId": 1076,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560545,
+      "utcDate": "2026-08-22T14:00:00Z",
+      "localDate": "2026-08-22",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 351,
+      "awayTeamId": 341,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560547,
+      "utcDate": "2026-08-22T16:30:00Z",
+      "localDate": "2026-08-22",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 402,
+      "awayTeamId": 73,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560548,
+      "utcDate": "2026-08-23T13:00:00Z",
+      "localDate": "2026-08-23",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 65,
+      "awayTeamId": 1044,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560549,
+      "utcDate": "2026-08-23T13:00:00Z",
+      "localDate": "2026-08-23",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 397,
+      "awayTeamId": 58,
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "id": 560550,
+      "utcDate": "2026-08-23T15:30:00Z",
+      "localDate": "2026-08-23",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 1,
+      "homeTeamId": 67,
+      "awayTeamId": 64,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560555,
+      "utcDate": "2026-08-28T19:00:00Z",
+      "localDate": "2026-08-28",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 2,
+      "homeTeamId": 354,
+      "awayTeamId": 65,
+      "score": {
+        "home": 1,
+        "away": 4
+      }
+    },
+    {
+      "id": 560552,
+      "utcDate": "2026-08-29T11:30:00Z",
+      "localDate": "2026-08-29",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 2,
+      "homeTeamId": 64,
+      "awayTeamId": 351,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560556,
+      "utcDate": "2026-08-30T13:00:00Z",
+      "localDate": "2026-08-30",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 2,
+      "homeTeamId": 61,
+      "awayTeamId": 397,
+      "score": {
+        "home": 4,
+        "away": 3
+      }
+    },
+    {
+      "id": 560559,
+      "utcDate": "2026-08-30T13:00:00Z",
+      "localDate": "2026-08-30",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 2,
+      "homeTeamId": 341,
+      "awayTeamId": 402,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560557,
+      "utcDate": "2026-08-31T19:00:00Z",
+      "localDate": "2026-08-31",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 2,
+      "homeTeamId": 58,
+      "awayTeamId": 57,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560566,
+      "utcDate": "2026-09-04T19:00:00Z",
+      "localDate": "2026-09-04",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 3,
+      "homeTeamId": 349,
+      "awayTeamId": 64,
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "id": 560563,
+      "utcDate": "2026-09-05T14:00:00Z",
+      "localDate": "2026-09-05",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 3,
+      "homeTeamId": 65,
+      "awayTeamId": 1076,
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": 560564,
+      "utcDate": "2026-09-05T14:00:00Z",
+      "localDate": "2026-09-05",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 3,
+      "homeTeamId": 397,
+      "awayTeamId": 341,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560565,
+      "utcDate": "2026-09-05T14:00:00Z",
+      "localDate": "2026-09-05",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 3,
+      "homeTeamId": 402,
+      "awayTeamId": 71,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560570,
+      "utcDate": "2026-09-06T15:30:00Z",
+      "localDate": "2026-09-06",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 3,
+      "homeTeamId": 57,
+      "awayTeamId": 61,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560573,
+      "utcDate": "2026-09-12T14:00:00Z",
+      "localDate": "2026-09-12",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 64,
+      "awayTeamId": 63,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560576,
+      "utcDate": "2026-09-12T14:00:00Z",
+      "localDate": "2026-09-12",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 1044,
+      "awayTeamId": 402,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560577,
+      "utcDate": "2026-09-12T19:00:00Z",
+      "localDate": "2026-09-12",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 71,
+      "awayTeamId": 57,
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "id": 560578,
+      "utcDate": "2026-09-13T13:00:00Z",
+      "localDate": "2026-09-13",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 1076,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 5
+      }
+    },
+    {
+      "id": 560580,
+      "utcDate": "2026-09-13T15:30:00Z",
+      "localDate": "2026-09-13",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 66,
+      "awayTeamId": 65,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560579,
+      "utcDate": "2026-09-14T19:00:00Z",
+      "localDate": "2026-09-14",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 4,
+      "homeTeamId": 341,
+      "awayTeamId": 67,
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "id": 560591,
+      "utcDate": "2026-09-18T19:00:00Z",
+      "localDate": "2026-09-18",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 5,
+      "homeTeamId": 402,
+      "awayTeamId": 61,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560586,
+      "utcDate": "2026-09-19T14:00:00Z",
+      "localDate": "2026-09-19",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 5,
+      "homeTeamId": 397,
+      "awayTeamId": 57,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560582,
+      "utcDate": "2026-09-20T13:00:00Z",
+      "localDate": "2026-09-20",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 5,
+      "homeTeamId": 1044,
+      "awayTeamId": 64,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560585,
+      "utcDate": "2026-09-20T13:00:00Z",
+      "localDate": "2026-09-20",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 5,
+      "homeTeamId": 341,
+      "awayTeamId": 354,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560590,
+      "utcDate": "2026-09-20T13:00:00Z",
+      "localDate": "2026-09-20",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 5,
+      "homeTeamId": 65,
+      "awayTeamId": 71,
+      "score": {
+        "home": 5,
+        "away": 3
+      }
+    },
+    {
+      "id": 560593,
+      "utcDate": "2026-10-10T11:30:00Z",
+      "localDate": "2026-10-10",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeamId": 57,
+      "awayTeamId": 341,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560592,
+      "utcDate": "2026-10-10T14:00:00Z",
+      "localDate": "2026-10-10",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeamId": 71,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "id": 560601,
+      "utcDate": "2026-10-10T14:00:00Z",
+      "localDate": "2026-10-10",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeamId": 58,
+      "awayTeamId": 402,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560598,
+      "utcDate": "2026-10-11T15:30:00Z",
+      "localDate": "2026-10-11",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 6,
+      "homeTeamId": 64,
+      "awayTeamId": 65,
+      "score": {
+        "home": 0,
+        "away": 3
+      }
+    },
+    {
+      "id": 560610,
+      "utcDate": "2026-10-17T14:00:00Z",
+      "localDate": "2026-10-17",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 7,
+      "homeTeamId": 65,
+      "awayTeamId": 349,
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "id": 560611,
+      "utcDate": "2026-10-17T14:00:00Z",
+      "localDate": "2026-10-17",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 7,
+      "homeTeamId": 402,
+      "awayTeamId": 64,
+      "score": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "id": 560605,
+      "utcDate": "2026-10-18T13:00:00Z",
+      "localDate": "2026-10-18",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 7,
+      "homeTeamId": 341,
+      "awayTeamId": 66,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560609,
+      "utcDate": "2026-10-18T13:00:00Z",
+      "localDate": "2026-10-18",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 7,
+      "homeTeamId": 397,
+      "awayTeamId": 354,
+      "score": {
+        "home": 5,
+        "away": 0
+      }
+    },
+    {
+      "id": 560608,
+      "utcDate": "2026-10-18T15:30:00Z",
+      "localDate": "2026-10-18",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 7,
+      "homeTeamId": 351,
+      "awayTeamId": 57,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560614,
+      "utcDate": "2026-10-24T11:30:00Z",
+      "localDate": "2026-10-24",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 8,
+      "homeTeamId": 58,
+      "awayTeamId": 65,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560616,
+      "utcDate": "2026-10-24T14:00:00Z",
+      "localDate": "2026-10-24",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 8,
+      "homeTeamId": 57,
+      "awayTeamId": 62,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560612,
+      "utcDate": "2026-10-25T14:00:00Z",
+      "localDate": "2026-10-25",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 8,
+      "homeTeamId": 64,
+      "awayTeamId": 397,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560619,
+      "utcDate": "2026-10-25T14:00:00Z",
+      "localDate": "2026-10-25",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 8,
+      "homeTeamId": 322,
+      "awayTeamId": 402,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560621,
+      "utcDate": "2026-10-25T16:30:00Z",
+      "localDate": "2026-10-25",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 8,
+      "homeTeamId": 71,
+      "awayTeamId": 341,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560623,
+      "utcDate": "2026-10-31T15:00:00Z",
+      "localDate": "2026-10-31",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 9,
+      "homeTeamId": 65,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560624,
+      "utcDate": "2026-10-31T15:00:00Z",
+      "localDate": "2026-10-31",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 9,
+      "homeTeamId": 1044,
+      "awayTeamId": 341,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560630,
+      "utcDate": "2026-10-31T15:00:00Z",
+      "localDate": "2026-10-31",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 9,
+      "homeTeamId": 402,
+      "awayTeamId": 351,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560631,
+      "utcDate": "2026-11-01T16:30:00Z",
+      "localDate": "2026-11-01",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 9,
+      "homeTeamId": 64,
+      "awayTeamId": 57,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560632,
+      "utcDate": "2026-11-07T12:30:00Z",
+      "localDate": "2026-11-07",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 10,
+      "homeTeamId": 341,
+      "awayTeamId": 73,
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": 560640,
+      "utcDate": "2026-11-07T15:00:00Z",
+      "localDate": "2026-11-07",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 10,
+      "homeTeamId": 57,
+      "awayTeamId": 322,
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": 560641,
+      "utcDate": "2026-11-07T17:30:00Z",
+      "localDate": "2026-11-07",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 10,
+      "homeTeamId": 351,
+      "awayTeamId": 65,
+      "score": {
+        "home": 3,
+        "away": 1
+      }
+    },
+    {
+      "id": 560635,
+      "utcDate": "2026-11-08T14:00:00Z",
+      "localDate": "2026-11-08",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 10,
+      "homeTeamId": 354,
+      "awayTeamId": 64,
+      "score": {
+        "home": 1,
+        "away": 3
+      }
+    },
+    {
+      "id": 560638,
+      "utcDate": "2026-11-08T14:00:00Z",
+      "localDate": "2026-11-08",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 10,
+      "homeTeamId": 397,
+      "awayTeamId": 402,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560643,
+      "utcDate": "2026-11-21T12:30:00Z",
+      "localDate": "2026-11-21",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 65,
+      "awayTeamId": 63,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560642,
+      "utcDate": "2026-11-21T15:00:00Z",
+      "localDate": "2026-11-21",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 61,
+      "awayTeamId": 341,
+      "score": {
+        "home": 1,
+        "away": 4
+      }
+    },
+    {
+      "id": 560651,
+      "utcDate": "2026-11-21T17:30:00Z",
+      "localDate": "2026-11-21",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 67,
+      "awayTeamId": 57,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560646,
+      "utcDate": "2026-11-22T14:00:00Z",
+      "localDate": "2026-11-22",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 322,
+      "awayTeamId": 397,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560645,
+      "utcDate": "2026-11-22T16:30:00Z",
+      "localDate": "2026-11-22",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 64,
+      "awayTeamId": 66,
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "id": 560649,
+      "utcDate": "2026-11-23T20:00:00Z",
+      "localDate": "2026-11-23",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 11,
+      "homeTeamId": 402,
+      "awayTeamId": 62,
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "id": 560652,
+      "utcDate": "2026-11-28T15:00:00Z",
+      "localDate": "2026-11-28",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 12,
+      "homeTeamId": 341,
+      "awayTeamId": 1076,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560655,
+      "utcDate": "2026-11-28T15:00:00Z",
+      "localDate": "2026-11-28",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 12,
+      "homeTeamId": 66,
+      "awayTeamId": 402,
+      "score": {
+        "home": 0,
+        "away": 4
+      }
+    },
+    {
+      "id": 560656,
+      "utcDate": "2026-11-29T12:00:00Z",
+      "localDate": "2026-11-29",
+      "kickoff": "12:00",
+      "status": "FINISHED",
+      "matchday": 12,
+      "homeTeamId": 62,
+      "awayTeamId": 64,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560659,
+      "utcDate": "2026-11-29T14:05:00Z",
+      "localDate": "2026-11-29",
+      "kickoff": "14:05",
+      "status": "FINISHED",
+      "matchday": 12,
+      "homeTeamId": 397,
+      "awayTeamId": 67,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 560654,
+      "utcDate": "2026-11-29T16:30:00Z",
+      "localDate": "2026-11-29",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 12,
+      "homeTeamId": 57,
+      "awayTeamId": 65,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 560663,
+      "utcDate": "2026-12-02T19:30:00Z",
+      "localDate": "2026-12-02",
+      "kickoff": "19:30",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeamId": 64,
+      "awayTeamId": 71,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560669,
+      "utcDate": "2026-12-02T19:30:00Z",
+      "localDate": "2026-12-02",
+      "kickoff": "19:30",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeamId": 65,
+      "awayTeamId": 341,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 560667,
+      "utcDate": "2026-12-02T20:15:00Z",
+      "localDate": "2026-12-02",
+      "kickoff": "20:15",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeamId": 402,
+      "awayTeamId": 57,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560671,
+      "utcDate": "2026-12-02T20:15:00Z",
+      "localDate": "2026-12-02",
+      "kickoff": "20:15",
+      "status": "FINISHED",
+      "matchday": 13,
+      "homeTeamId": 1044,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560676,
+      "utcDate": "2026-12-05T12:30:00Z",
+      "localDate": "2026-12-05",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeamId": 61,
+      "awayTeamId": 64,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560674,
+      "utcDate": "2026-12-05T15:00:00Z",
+      "localDate": "2026-12-05",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeamId": 341,
+      "awayTeamId": 349,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560680,
+      "utcDate": "2026-12-05T17:30:00Z",
+      "localDate": "2026-12-05",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeamId": 351,
+      "awayTeamId": 397,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560677,
+      "utcDate": "2026-12-05T20:00:00Z",
+      "localDate": "2026-12-05",
+      "kickoff": "20:00",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeamId": 402,
+      "awayTeamId": 65,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560672,
+      "utcDate": "2026-12-06T16:30:00Z",
+      "localDate": "2026-12-06",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 14,
+      "homeTeamId": 73,
+      "awayTeamId": 57,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 560690,
+      "utcDate": "2026-12-12T15:00:00Z",
+      "localDate": "2026-12-12",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 15,
+      "homeTeamId": 64,
+      "awayTeamId": 341,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 560691,
+      "utcDate": "2026-12-12T15:00:00Z",
+      "localDate": "2026-12-12",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 15,
+      "homeTeamId": 63,
+      "awayTeamId": 402,
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "id": 560689,
+      "utcDate": "2026-12-12T17:30:00Z",
+      "localDate": "2026-12-12",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 15,
+      "homeTeamId": 65,
+      "awayTeamId": 61,
+      "score": {
+        "home": 3,
+        "away": 3
+      }
+    },
+    {
+      "id": 560685,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "localDate": "2026-12-13",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 15,
+      "homeTeamId": 397,
+      "awayTeamId": 62,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560688,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "localDate": "2026-12-13",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 15,
+      "homeTeamId": 57,
+      "awayTeamId": 1044,
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "id": 560695,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "localDate": "2026-12-19",
+      "kickoff": "12:30",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 402,
+      "awayTeamId": 67,
+      "score": {
+        "home": 1,
+        "away": 4
+      }
+    },
+    {
+      "id": 560692,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "localDate": "2026-12-19",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 341,
+      "awayTeamId": 63,
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 560696,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "localDate": "2026-12-19",
+      "kickoff": "15:00",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 65,
+      "awayTeamId": 322,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560700,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "localDate": "2026-12-19",
+      "kickoff": "17:30",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 64,
+      "awayTeamId": 73,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 560693,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "localDate": "2026-12-20",
+      "kickoff": "14:00",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 397,
+      "awayTeamId": 349,
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "id": 560699,
+      "utcDate": "2026-12-20T16:30:00Z",
+      "localDate": "2026-12-20",
+      "kickoff": "16:30",
+      "status": "FINISHED",
+      "matchday": 16,
+      "homeTeamId": 57,
+      "awayTeamId": 66,
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "id": 560702,
+      "utcDate": "2026-12-26T12:30:00Z",
+      "localDate": "2026-12-26",
+      "kickoff": "12:30",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 58,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560708,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "localDate": "2026-12-26",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 63,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560711,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "localDate": "2026-12-26",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 349,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560710,
+      "utcDate": "2026-12-26T17:30:00Z",
+      "localDate": "2026-12-26",
+      "kickoff": "17:30",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 322,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560707,
+      "utcDate": "2026-12-26T20:00:00Z",
+      "localDate": "2026-12-26",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 67,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560704,
+      "utcDate": "2026-12-27T19:00:00Z",
+      "localDate": "2026-12-27",
+      "kickoff": "19:00",
+      "status": "TIMED",
+      "matchday": 17,
+      "homeTeamId": 354,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560716,
+      "utcDate": "2026-12-29T19:30:00Z",
+      "localDate": "2026-12-29",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 322,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560719,
+      "utcDate": "2026-12-29T19:30:00Z",
+      "localDate": "2026-12-29",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 73,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560720,
+      "utcDate": "2026-12-29T20:15:00Z",
+      "localDate": "2026-12-29",
+      "kickoff": "20:15",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 62,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560712,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "localDate": "2026-12-30",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 63,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560713,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "localDate": "2026-12-30",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 1076,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560714,
+      "utcDate": "2026-12-30T20:15:00Z",
+      "localDate": "2026-12-30",
+      "kickoff": "20:15",
+      "status": "TIMED",
+      "matchday": 18,
+      "homeTeamId": 58,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560724,
+      "utcDate": "2027-01-01T20:00:00Z",
+      "localDate": "2027-01-01",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 341,
+      "awayTeamId": 62,
+      "score": null
+    },
+    {
+      "id": 560730,
+      "utcDate": "2027-01-02T12:30:00Z",
+      "localDate": "2027-01-02",
+      "kickoff": "12:30",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 397,
+      "awayTeamId": 66,
+      "score": null
+    },
+    {
+      "id": 560723,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "localDate": "2027-01-02",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 402,
+      "awayTeamId": 354,
+      "score": null
+    },
+    {
+      "id": 560725,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "localDate": "2027-01-02",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 57,
+      "awayTeamId": 349,
+      "score": null
+    },
+    {
+      "id": 560727,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "localDate": "2027-01-02",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 64,
+      "awayTeamId": 1076,
+      "score": null
+    },
+    {
+      "id": 560731,
+      "utcDate": "2027-01-03T16:30:00Z",
+      "localDate": "2027-01-03",
+      "kickoff": "16:30",
+      "status": "TIMED",
+      "matchday": 19,
+      "homeTeamId": 65,
+      "awayTeamId": 73,
+      "score": null
+    },
+    {
+      "id": 560732,
+      "utcDate": "2027-01-05T19:30:00Z",
+      "localDate": "2027-01-05",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 20,
+      "homeTeamId": 57,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560735,
+      "utcDate": "2027-01-05T19:30:00Z",
+      "localDate": "2027-01-05",
+      "kickoff": "19:30",
+      "status": "TIMED",
+      "matchday": 20,
+      "homeTeamId": 397,
+      "awayTeamId": 1044,
+      "score": null
+    },
+    {
+      "id": 560739,
+      "utcDate": "2027-01-05T20:15:00Z",
+      "localDate": "2027-01-05",
+      "kickoff": "20:15",
+      "status": "TIMED",
+      "matchday": 20,
+      "homeTeamId": 71,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560733,
+      "utcDate": "2027-01-06T20:15:00Z",
+      "localDate": "2027-01-06",
+      "kickoff": "20:15",
+      "status": "TIMED",
+      "matchday": 20,
+      "homeTeamId": 341,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560743,
+      "utcDate": "2027-01-16T15:00:00Z",
+      "localDate": "2027-01-16",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 21,
+      "homeTeamId": 65,
+      "awayTeamId": 351,
+      "score": null
+    },
+    {
+      "id": 560749,
+      "utcDate": "2027-01-16T15:00:00Z",
+      "localDate": "2027-01-16",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 21,
+      "homeTeamId": 64,
+      "awayTeamId": 354,
+      "score": null
+    },
+    {
+      "id": 560750,
+      "utcDate": "2027-01-16T15:00:00Z",
+      "localDate": "2027-01-16",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 21,
+      "homeTeamId": 322,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560747,
+      "utcDate": "2027-01-17T16:30:00Z",
+      "localDate": "2027-01-17",
+      "kickoff": "16:30",
+      "status": "TIMED",
+      "matchday": 21,
+      "homeTeamId": 73,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560745,
+      "utcDate": "2027-01-18T20:00:00Z",
+      "localDate": "2027-01-18",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 21,
+      "homeTeamId": 402,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560756,
+      "utcDate": "2027-01-23T17:30:00Z",
+      "localDate": "2027-01-23",
+      "kickoff": "17:30",
+      "status": "TIMED",
+      "matchday": 22,
+      "homeTeamId": 57,
+      "awayTeamId": 67,
+      "score": null
+    },
+    {
+      "id": 560760,
+      "utcDate": "2027-01-23T20:00:00Z",
+      "localDate": "2027-01-23",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 22,
+      "homeTeamId": 397,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560753,
+      "utcDate": "2027-01-24T14:00:00Z",
+      "localDate": "2027-01-24",
+      "kickoff": "14:00",
+      "status": "TIMED",
+      "matchday": 22,
+      "homeTeamId": 62,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560759,
+      "utcDate": "2027-01-24T16:30:00Z",
+      "localDate": "2027-01-24",
+      "kickoff": "16:30",
+      "status": "TIMED",
+      "matchday": 22,
+      "homeTeamId": 66,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560757,
+      "utcDate": "2027-01-25T20:00:00Z",
+      "localDate": "2027-01-25",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 22,
+      "homeTeamId": 341,
+      "awayTeamId": 61,
+      "score": null
+    },
+    {
+      "id": 560769,
+      "utcDate": "2027-01-30T12:30:00Z",
+      "localDate": "2027-01-30",
+      "kickoff": "12:30",
+      "status": "TIMED",
+      "matchday": 23,
+      "homeTeamId": 64,
+      "awayTeamId": 62,
+      "score": null
+    },
+    {
+      "id": 560764,
+      "utcDate": "2027-01-30T15:00:00Z",
+      "localDate": "2027-01-30",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 23,
+      "homeTeamId": 67,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560766,
+      "utcDate": "2027-01-31T14:00:00Z",
+      "localDate": "2027-01-31",
+      "kickoff": "14:00",
+      "status": "TIMED",
+      "matchday": 23,
+      "homeTeamId": 1076,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560770,
+      "utcDate": "2027-01-31T16:30:00Z",
+      "localDate": "2027-01-31",
+      "kickoff": "16:30",
+      "status": "TIMED",
+      "matchday": 23,
+      "homeTeamId": 65,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560763,
+      "utcDate": "2027-02-01T20:00:00Z",
+      "localDate": "2027-02-01",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 23,
+      "homeTeamId": 402,
+      "awayTeamId": 66,
+      "score": null
+    },
+    {
+      "id": 560772,
+      "utcDate": "2027-02-06T15:00:00Z",
+      "localDate": "2027-02-06",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeamId": 57,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560773,
+      "utcDate": "2027-02-06T15:00:00Z",
+      "localDate": "2027-02-06",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeamId": 397,
+      "awayTeamId": 322,
+      "score": null
+    },
+    {
+      "id": 560778,
+      "utcDate": "2027-02-06T15:00:00Z",
+      "localDate": "2027-02-06",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeamId": 63,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560779,
+      "utcDate": "2027-02-06T15:00:00Z",
+      "localDate": "2027-02-06",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeamId": 341,
+      "awayTeamId": 1044,
+      "score": null
+    },
+    {
+      "id": 560781,
+      "utcDate": "2027-02-06T15:00:00Z",
+      "localDate": "2027-02-06",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 24,
+      "homeTeamId": 351,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560782,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 62,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560783,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 1076,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560786,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 354,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560789,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 73,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560790,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 66,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560791,
+      "utcDate": "2027-02-10T20:00:00Z",
+      "localDate": "2027-02-10",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 25,
+      "homeTeamId": 349,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560792,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 65,
+      "awayTeamId": 67,
+      "score": null
+    },
+    {
+      "id": 560794,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 402,
+      "awayTeamId": 1076,
+      "score": null
+    },
+    {
+      "id": 560796,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 64,
+      "awayTeamId": 322,
+      "score": null
+    },
+    {
+      "id": 560797,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 57,
+      "awayTeamId": 63,
+      "score": null
+    },
+    {
+      "id": 560799,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 397,
+      "awayTeamId": 73,
+      "score": null
+    },
+    {
+      "id": 560801,
+      "utcDate": "2027-02-20T15:00:00Z",
+      "localDate": "2027-02-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 26,
+      "homeTeamId": 341,
+      "awayTeamId": 58,
+      "score": null
+    },
+    {
+      "id": 560803,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 66,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560804,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 349,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560807,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 63,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560809,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 73,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560810,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 67,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560811,
+      "utcDate": "2027-02-27T15:00:00Z",
+      "localDate": "2027-02-27",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 27,
+      "homeTeamId": 322,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560814,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 65,
+      "awayTeamId": 62,
+      "score": null
+    },
+    {
+      "id": 560815,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 57,
+      "awayTeamId": 354,
+      "score": null
+    },
+    {
+      "id": 560816,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 341,
+      "awayTeamId": 322,
+      "score": null
+    },
+    {
+      "id": 560818,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 64,
+      "awayTeamId": 58,
+      "score": null
+    },
+    {
+      "id": 560819,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 397,
+      "awayTeamId": 63,
+      "score": null
+    },
+    {
+      "id": 560820,
+      "utcDate": "2027-03-03T20:00:00Z",
+      "localDate": "2027-03-03",
+      "kickoff": "20:00",
+      "status": "TIMED",
+      "matchday": 28,
+      "homeTeamId": 402,
+      "awayTeamId": 349,
+      "score": null
+    },
+    {
+      "id": 560822,
+      "utcDate": "2027-03-13T15:00:00Z",
+      "localDate": "2027-03-13",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 29,
+      "homeTeamId": 341,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560825,
+      "utcDate": "2027-03-13T15:00:00Z",
+      "localDate": "2027-03-13",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 29,
+      "homeTeamId": 64,
+      "awayTeamId": 349,
+      "score": null
+    },
+    {
+      "id": 560826,
+      "utcDate": "2027-03-13T15:00:00Z",
+      "localDate": "2027-03-13",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 29,
+      "homeTeamId": 1076,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560828,
+      "utcDate": "2027-03-13T15:00:00Z",
+      "localDate": "2027-03-13",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 29,
+      "homeTeamId": 61,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560831,
+      "utcDate": "2027-03-13T15:00:00Z",
+      "localDate": "2027-03-13",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 29,
+      "homeTeamId": 71,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560832,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 402,
+      "awayTeamId": 1044,
+      "score": null
+    },
+    {
+      "id": 560833,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 397,
+      "awayTeamId": 1076,
+      "score": null
+    },
+    {
+      "id": 560834,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 65,
+      "awayTeamId": 66,
+      "score": null
+    },
+    {
+      "id": 560836,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 57,
+      "awayTeamId": 71,
+      "score": null
+    },
+    {
+      "id": 560837,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 63,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560841,
+      "utcDate": "2027-03-20T15:00:00Z",
+      "localDate": "2027-03-20",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 30,
+      "homeTeamId": 67,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560843,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 341,
+      "awayTeamId": 351,
+      "score": null
+    },
+    {
+      "id": 560846,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 64,
+      "awayTeamId": 67,
+      "score": null
+    },
+    {
+      "id": 560847,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 1076,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560848,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 1044,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560850,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 73,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560851,
+      "utcDate": "2027-04-10T14:00:00Z",
+      "localDate": "2027-04-10",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 31,
+      "homeTeamId": 58,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560852,
+      "utcDate": "2027-04-17T14:00:00Z",
+      "localDate": "2027-04-17",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 32,
+      "homeTeamId": 397,
+      "awayTeamId": 61,
+      "score": null
+    },
+    {
+      "id": 560854,
+      "utcDate": "2027-04-17T14:00:00Z",
+      "localDate": "2027-04-17",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 32,
+      "homeTeamId": 402,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560855,
+      "utcDate": "2027-04-17T14:00:00Z",
+      "localDate": "2027-04-17",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 32,
+      "homeTeamId": 351,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560857,
+      "utcDate": "2027-04-17T14:00:00Z",
+      "localDate": "2027-04-17",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 32,
+      "homeTeamId": 57,
+      "awayTeamId": 58,
+      "score": null
+    },
+    {
+      "id": 560859,
+      "utcDate": "2027-04-17T14:00:00Z",
+      "localDate": "2027-04-17",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 32,
+      "homeTeamId": 65,
+      "awayTeamId": 354,
+      "score": null
+    },
+    {
+      "id": 560862,
+      "utcDate": "2027-04-24T14:00:00Z",
+      "localDate": "2027-04-24",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeamId": 61,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560863,
+      "utcDate": "2027-04-24T14:00:00Z",
+      "localDate": "2027-04-24",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeamId": 1044,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560866,
+      "utcDate": "2027-04-24T14:00:00Z",
+      "localDate": "2027-04-24",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeamId": 62,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560870,
+      "utcDate": "2027-04-24T14:00:00Z",
+      "localDate": "2027-04-24",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeamId": 402,
+      "awayTeamId": 63,
+      "score": null
+    },
+    {
+      "id": 560871,
+      "utcDate": "2027-04-24T14:00:00Z",
+      "localDate": "2027-04-24",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 33,
+      "homeTeamId": 341,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560873,
+      "utcDate": "2027-05-01T14:00:00Z",
+      "localDate": "2027-05-01",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 34,
+      "homeTeamId": 397,
+      "awayTeamId": 351,
+      "score": null
+    },
+    {
+      "id": 560876,
+      "utcDate": "2027-05-01T14:00:00Z",
+      "localDate": "2027-05-01",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 34,
+      "homeTeamId": 65,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560878,
+      "utcDate": "2027-05-01T14:00:00Z",
+      "localDate": "2027-05-01",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 34,
+      "homeTeamId": 64,
+      "awayTeamId": 61,
+      "score": null
+    },
+    {
+      "id": 560879,
+      "utcDate": "2027-05-01T14:00:00Z",
+      "localDate": "2027-05-01",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 34,
+      "homeTeamId": 57,
+      "awayTeamId": 73,
+      "score": null
+    },
+    {
+      "id": 560881,
+      "utcDate": "2027-05-01T14:00:00Z",
+      "localDate": "2027-05-01",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 34,
+      "homeTeamId": 349,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560882,
+      "utcDate": "2027-05-08T14:00:00Z",
+      "localDate": "2027-05-08",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 35,
+      "homeTeamId": 65,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560883,
+      "utcDate": "2027-05-08T14:00:00Z",
+      "localDate": "2027-05-08",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 35,
+      "homeTeamId": 341,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560886,
+      "utcDate": "2027-05-08T14:00:00Z",
+      "localDate": "2027-05-08",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 35,
+      "homeTeamId": 402,
+      "awayTeamId": 58,
+      "score": null
+    },
+    {
+      "id": 560888,
+      "utcDate": "2027-05-08T14:00:00Z",
+      "localDate": "2027-05-08",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 35,
+      "homeTeamId": 397,
+      "awayTeamId": 71,
+      "score": null
+    },
+    {
+      "id": 560893,
+      "utcDate": "2027-05-15T14:00:00Z",
+      "localDate": "2027-05-15",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 36,
+      "homeTeamId": 64,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560894,
+      "utcDate": "2027-05-15T14:00:00Z",
+      "localDate": "2027-05-15",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 36,
+      "homeTeamId": 349,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560895,
+      "utcDate": "2027-05-15T14:00:00Z",
+      "localDate": "2027-05-15",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 36,
+      "homeTeamId": 57,
+      "awayTeamId": 351,
+      "score": null
+    },
+    {
+      "id": 560897,
+      "utcDate": "2027-05-15T14:00:00Z",
+      "localDate": "2027-05-15",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 36,
+      "homeTeamId": 66,
+      "awayTeamId": 341,
+      "score": null
+    },
+    {
+      "id": 560898,
+      "utcDate": "2027-05-15T14:00:00Z",
+      "localDate": "2027-05-15",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 36,
+      "homeTeamId": 354,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560902,
+      "utcDate": "2027-05-23T14:00:00Z",
+      "localDate": "2027-05-23",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 37,
+      "homeTeamId": 402,
+      "awayTeamId": 322,
+      "score": null
+    },
+    {
+      "id": 560905,
+      "utcDate": "2027-05-23T14:00:00Z",
+      "localDate": "2027-05-23",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 37,
+      "homeTeamId": 341,
+      "awayTeamId": 71,
+      "score": null
+    },
+    {
+      "id": 560906,
+      "utcDate": "2027-05-23T14:00:00Z",
+      "localDate": "2027-05-23",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 37,
+      "homeTeamId": 397,
+      "awayTeamId": 64,
+      "score": null
+    },
+    {
+      "id": 560910,
+      "utcDate": "2027-05-23T14:00:00Z",
+      "localDate": "2027-05-23",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 37,
+      "homeTeamId": 62,
+      "awayTeamId": 57,
+      "score": null
+    },
+    {
+      "id": 560911,
+      "utcDate": "2027-05-23T14:00:00Z",
+      "localDate": "2027-05-23",
+      "kickoff": "15:00",
+      "status": "TIMED",
+      "matchday": 37,
+      "homeTeamId": 65,
+      "awayTeamId": 58,
+      "score": null
+    },
+    {
+      "id": 560913,
+      "utcDate": "2027-05-30T15:00:00Z",
+      "localDate": "2027-05-30",
+      "kickoff": "16:00",
+      "status": "TIMED",
+      "matchday": 38,
+      "homeTeamId": 57,
+      "awayTeamId": 397,
+      "score": null
+    },
+    {
+      "id": 560914,
+      "utcDate": "2027-05-30T15:00:00Z",
+      "localDate": "2027-05-30",
+      "kickoff": "16:00",
+      "status": "TIMED",
+      "matchday": 38,
+      "homeTeamId": 64,
+      "awayTeamId": 1044,
+      "score": null
+    },
+    {
+      "id": 560919,
+      "utcDate": "2027-05-30T15:00:00Z",
+      "localDate": "2027-05-30",
+      "kickoff": "16:00",
+      "status": "TIMED",
+      "matchday": 38,
+      "homeTeamId": 71,
+      "awayTeamId": 65,
+      "score": null
+    },
+    {
+      "id": 560920,
+      "utcDate": "2027-05-30T15:00:00Z",
+      "localDate": "2027-05-30",
+      "kickoff": "16:00",
+      "status": "TIMED",
+      "matchday": 38,
+      "homeTeamId": 61,
+      "awayTeamId": 402,
+      "score": null
+    },
+    {
+      "id": 560921,
+      "utcDate": "2027-05-30T15:00:00Z",
+      "localDate": "2027-05-30",
+      "kickoff": "16:00",
+      "status": "TIMED",
+      "matchday": 38,
+      "homeTeamId": 354,
+      "awayTeamId": 341,
+      "score": null
+    }
+  ]
+}

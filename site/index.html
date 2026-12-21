@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Premier League run-in, compared fixture by fixture.">
+  <meta name="theme-color" content="#071a16">
+  <title>The Business End of the Season</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://crests.football-data.org">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="shell hero__inner">
+      <p class="eyebrow">Premier League run-in</p>
+      <div class="hero__title-row">
+        <h1>The Business End<br><span>of the Season</span></h1>
+        <div class="season-mark" id="season-mark" aria-label="Season">—</div>
+      </div>
+      <p class="hero__intro">Six teams. One table. Every turn in the title race.</p>
+      <div class="update-status" id="update-status" role="status" aria-live="polite">
+        Loading the latest table…
+      </div>
+    </div>
+  </header>
+
+  <main class="shell" id="main-content">
+    <section class="section" aria-labelledby="standings-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">The contenders</p>
+          <h2 id="standings-title">Current top six</h2>
+        </div>
+        <p class="section-note">Max points assumes a win in every remaining match.</p>
+      </div>
+      <div class="standings" id="standings" aria-live="polite"></div>
+    </section>
+
+    <section class="section fixtures-section" aria-labelledby="fixtures-title">
+      <div class="section-heading section-heading--fixtures">
+        <div>
+          <p class="section-kicker">The road ahead</p>
+          <h2 id="fixtures-title">Fixture comparison</h2>
+        </div>
+        <div class="month-controls" aria-label="Month display controls">
+          <button type="button" class="text-button" id="expand-all">Expand all</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="text-button" id="collapse-all">Collapse all</button>
+        </div>
+      </div>
+      <p class="fixture-key">
+        <span><b class="venue venue--home">H</b> Home</span>
+        <span><b class="venue venue--away">A</b> Away</span>
+        <span><i class="result-dot result-dot--win"></i> Win</span>
+        <span><i class="result-dot result-dot--draw"></i> Draw</span>
+        <span><i class="result-dot result-dot--loss"></i> Loss</span>
+      </p>
+      <div id="fixtures" class="fixtures" aria-live="polite"></div>
+    </section>
+
+    <section class="method-note" aria-labelledby="method-title">
+      <h2 id="method-title">How “still alive” works</h2>
+      <p>A club is marked as mathematically alive while its maximum possible points can still equal or exceed the leader’s current total. Future results and goal-difference tie-breakers are not predicted.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__inner">
+      <p>TBEOTS</p>
+      <p>Data provided by <a href="https://www.football-data.org/">football-data.org</a></p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">JavaScript is required to display the latest standings and fixtures.</p>
+  </noscript>
+</body>
+</html>

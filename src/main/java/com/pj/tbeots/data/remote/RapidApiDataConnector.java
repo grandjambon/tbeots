@@ -23,11 +23,15 @@ public class RapidApiDataConnector {
 
     private Reader getReader(String url) throws IOException {
         OkHttpClient client = new OkHttpClient();
+        String apiKey = System.getenv("RAPIDAPI_KEY");
+        if (apiKey == null || apiKey.trim().isEmpty()) {
+            throw new IOException("RAPIDAPI_KEY is required");
+        }
 
         Request request = new Request.Builder()
                 .url(url)
                 .get()
-                .addHeader("x-rapidapi-key", "04add170e1mshff012d38da62bc4p15b7ebjsn838418bb9df5")
+                .addHeader("x-rapidapi-key", apiKey)
                 .addHeader("x-rapidapi-host", "football-web-pages1.p.rapidapi.com")
                 .build();
 

@@ -1,0 +1,30 @@
+{
+  "competition": {
+    "id": 2021,
+    "name": "Premier League",
+    "code": "PL",
+    "emblem": "https://crests.football-data.org/PL.png"
+  },
+  "season": {
+    "id": 3001,
+    "startDate": "2026-08-21",
+    "endDate": "2027-05-30",
+    "currentMatchday": 30
+  },
+  "standings": [
+    {
+      "stage": "REGULAR_SEASON",
+      "type": "TOTAL",
+      "table": [
+        {"position": 1, "team": {"id": 1, "name": "North City", "shortName": "North", "tla": "NOR", "crest": "https://example.com/1.svg"}, "playedGames": 30, "form": "W,W,D,W,W", "won": 22, "draw": 5, "lost": 3, "points": 71, "goalDifference": 42},
+        {"position": 2, "team": {"id": 2, "name": "South United", "shortName": "South", "tla": "SOU", "crest": "https://example.com/2.svg"}, "playedGames": 30, "form": "W,L,W,W,D", "won": 21, "draw": 4, "lost": 5, "points": 67, "goalDifference": 31},
+        {"position": 3, "team": {"id": 3, "name": "East Athletic", "shortName": "East", "tla": "EAS", "crest": "https://example.com/3.svg"}, "playedGames": 31, "form": "D,W,W,L,W", "won": 19, "draw": 7, "lost": 5, "points": 64, "goalDifference": 27},
+        {"position": 4, "team": {"id": 4, "name": "West Rovers", "shortName": "West", "tla": "WES", "crest": "https://example.com/4.svg"}, "playedGames": 30, "form": "W,W,L,D,W", "won": 18, "draw": 7, "lost": 5, "points": 61, "goalDifference": 22},
+        {"position": 5, "team": {"id": 5, "name": "Central FC", "shortName": "Central", "tla": "CEN", "crest": "https://example.com/5.svg"}, "playedGames": 31, "form": "L,W,D,W,L", "won": 17, "draw": 6, "lost": 8, "points": 57, "goalDifference": 16},
+        {"position": 6, "team": {"id": 6, "name": "County Town", "shortName": "County", "tla": "COU", "crest": "https://example.com/6.svg"}, "playedGames": 31, "form": "W,D,L,W,D", "won": 16, "draw": 7, "lost": 8, "points": 55, "goalDifference": 11},
+        {"position": 7, "team": {"id": 7, "name": "Harbour Albion", "shortName": "Harbour", "tla": "HAR", "crest": "https://example.com/7.svg"}, "playedGames": 31, "form": "L,L,W,D,W", "won": 14, "draw": 8, "lost": 9, "points": 50, "goalDifference": 4},
+        {"position": 8, "team": {"id": 8, "name": "Vale Wanderers", "shortName": "Vale", "tla": "VAL", "crest": "https://example.com/8.svg"}, "playedGames": 31, "form": "D,L,D,W,L", "won": 12, "draw": 8, "lost": 11, "points": 44, "goalDifference": -2}
+      ]
+    }
+  ]
+}
